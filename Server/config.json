@@ -1,0 +1,28 @@
+{
+  "group_seed": "29527996",
+  "hash_mode": "sha256",
+
+  "protections": {
+    "rate_limit": {
+      "enabled": false,
+      "window_seconds": 3,
+      "max_attempts": 7
+    },
+    "lockout": {
+      "enabled": false,
+      "threshold": 5
+    },
+    "captcha": {
+      "enabled": false,
+      "fail_threshold": 4
+    },
+    "totp": {
+      "enabled": true,
+      "time_step": 30,
+      "max_drift_steps": 1
+    },
+    "pepper": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "users":
+  [
+    {
+    "username": "seed",
+    "password": "29527996"
+    },
+    {
+    "username": "Tom",
+    "password": "76485321",
+    "totp_secret": "734518"
+    },
+    {
+    "username": "Tal",
+    "password": "32547856",
+    "totp_secret": "764953"
+    },
+    {
+    "username": "Almog",
+    "password": "48756235"
+    },
+    {
+    "username": "Dvir",
+    "password": "97658431"
+    },
+    {
+    "username": "Ori",
+    "password": "74632512"
+    },
+    {
+    "username": "Mark",
+    "password": "47125893"
+    },
+    {
+    "username": "Niv",
+    "password": "65478931"
+    },
+    {
+    "username": "Yuval",
+    "password": "79461367"
+    },
+    {
+    "username": "Lior",
+    "password": "58462137"
+    },
+    {
+    "username": "Noa",
+    "password": "no7645a3"
+    },
+    {
+    "username": "Roni",
+    "password": "ro7645ni"
+    },
+    {
+    "username": "Talia",
+    "password": "6tal476i"
+    },
+    {
+    "username": "Liat",
+    "password": "at4761li",
+    "totp_secret": "671493"
+    },
+    {
+    "username": "Dor",
+    "password": "7d6o4r65"
+    },
+    {
+    "username": "Liam",
+    "password": "l4i5a3m7"
+    },
+    {
+    "username": "Mia",
+    "password": "47mia893"
+    },
+    {
+    "username": "Sophia",
+    "password": "sop741ia"
+    },
+    {
+    "username": "James",
+    "password": "jam794es"
+    },
+    {
+    "username": "Jack",
+    "password": "5j4c2a3k"
+    },
+    {
+    "username": "Zoey",
+    "password": "2d6g!7&3",
+    "totp_secret": "668735"
+    },
+    {
+    "username": "Eden",
+    "password": "Z7p6@41H"
+    },
+    {
+    "username": "Iris",
+    "password": "3Ek8n*56"
+    },
+    {
+    "username": "Ariel",
+    "password": "48Js2$35",
+    "totp_secret": "963741"
+    },
+    {
+    "username": "Adir",
+    "password": "9Vb!7nO1"
+    },
+    {
+    "username": "Alex",
+    "password": "7Ko46!2p"
+    },
+    {
+    "username": "Eric",
+    "password": "4Q&2!5n8"
+    },
+    {
+    "username": "Cody",
+    "password": "6S5i7!81"
+    },
+    {
+    "username": "Taylor",
+    "password": "87V6J#7x"
+    },
+    {
+    "username": "April",
+    "password": "C58oC$71"
+    }
+  ]
+}
